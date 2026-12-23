@@ -12,3 +12,4 @@ output/
 
 # Editor settings
 .vscode/
+.task/checksum/convert
